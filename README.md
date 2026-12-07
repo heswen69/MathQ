@@ -7,20 +7,25 @@
 Интерфейс
 
 Поле викторины:
+
 <img width="475" height="385" alt="image" src="https://github.com/user-attachments/assets/a51fb368-9343-470d-ad46-d155fd623bcc" />
 
 
 Для начала игры надо нажать кнопку "запуск теста":
+
 <img width="349" height="58" alt="image" src="https://github.com/user-attachments/assets/6b5d817e-1eef-4e7f-b7a3-85de91b63f22" />
 
 
 После нажатия на кнопку нужно до завершения таймера ответить на все вопросы:
+
 <img width="414" height="37" alt="image" src="https://github.com/user-attachments/assets/b580c80e-9d3a-4673-8547-2c866e46bc71" />
 
 
 Если вы не успеете завершить викторину то высветится окно в которым пишется что вы не успели дописать
+
 <img width="164" height="128" alt="image" src="https://github.com/user-attachments/assets/f363dae3-985e-43ab-80cc-d36f8e62dfef" />
 
 
 В случае если вы успели ответить на все вопросы то высветится окно с поздравлением
+
 <img width="184" height="124" alt="image" src="https://github.com/user-attachments/assets/825697a8-3837-4398-90ce-c3d65d9cc752" />
